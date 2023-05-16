@@ -1,5 +1,5 @@
 # What dis
-We have a documentation website available at `[mit-unicycle.github.io](https://mit-unicycle.github.io/mit-unicycle/)`. It reflects exactly the contents of the branch `gh-pages` in the repo `mit-unicycle` You will never need to touch this branch, see below for how to change the docs.
+We have a documentation website available at [mit-unicycle.github.io](https://mit-unicycle.github.io/mit-unicycle/). It reflects exactly the contents of the branch `gh-pages` in the repo `mit-unicycle` You will never need to touch this branch, see below for how to change the docs.
 
 # Editting the docs
 Just go in the main branch of `mit-unicycle`, and edit whatever you want in the directory "docs". We use `mkdocs`, and you can follow [this documentation](https://www.mkdocs.org/user-guide/writing-your-docs/) for how to create content.
